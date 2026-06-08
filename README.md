@@ -1,6 +1,6 @@
 # Hi, I'm Yehonatan Kazarski 👾
 
-A cybersecurity enthusiast and a computer admirer in general — I do deep dives into anything cyber related.
+Everyone calls me **Yoni**. A cybersecurity enthusiast and a computer admirer in general — I do deep dives into anything cyber related.
 
 **My blog:** https://tasty-murder.github.io/
 
@@ -8,10 +8,11 @@ A cybersecurity enthusiast and a computer admirer in general — I do deep dives
 
 ### What I write about
 
-- Cybersecurity research & deep dives
-- CTF writeups & vulnerability analysis
-- Reverse engineering & low-level systems
-- Projects, experiments & notes
+- 💥 Binary exploitation & pwn — memory corruption, ROP, heap
+- 🔍 Reverse engineering & malware analysis
+- 🚩 CTF writeups & walkthroughs
+- 🐛 Vulnerability research & CVE analysis
+- 🧠 General cybersecurity research & deep dives
 
 ---
 
